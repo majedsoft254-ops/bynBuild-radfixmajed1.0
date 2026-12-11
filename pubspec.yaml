@@ -1,0 +1,14 @@
+name: auto_reply_majed_barhout
+description: Arabic automatic reply app by Majed Barhout for SMS and WhatsApp.
+publish_to: 'none'
+version: 2.2.0+220
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
